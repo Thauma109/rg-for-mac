@@ -1,5 +1,6 @@
 # RG For Mac 协作指南（AGENTS.md）
 
+Profile: general
 华南农业大学有线校园网 macOS 802.1X 认证工具：菜单栏 Objective-C App（`RGForMacApp/`）封装修改版 MiniEAP（`minieap-src/`，C）。
 
 ## 目录地图（先定位再读，禁扫 `.build-trash/`、`captures/`、`logs/`、`RG For Mac.app/`）
@@ -30,3 +31,4 @@
 
 - 复杂改动先 3 行复述目标、范围与验收命令；涉及构建/状态机改动必须跑完 `build.sh` + `test_app_bundle.sh` 实证。
 - 状态机/重连/网络解析类 Bug 优先在 `test_app_helpers.m` 补边界用例或 Guard Test，不堆废话注释。
+- 提交、发 PR 或改完 Review 前统一走 `ship-gate`（独立盲审 + 硬验证 + 本地 commit，等明确确认后再 push）。
